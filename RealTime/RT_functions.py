@@ -398,8 +398,14 @@ class Video():
         self.q_frmyx = multiprocessing.Queue(buffer)
         self.q_frmdist = multiprocessing.Queue(buffer)
         self.q_roi = multiprocessing.Queue(buffer)
-
-        
+        self.freeze_method = None 
+        self.freeze_buffer = [] 
+        self.freeze_buffer_size = None
+        self.freeze_thresh = None
+        self.freeze_thresh_method = None
+        self.freeze_state = False 
+        self.freeze_motion_thresh = None
+        self.freeze = False
 
     def scale_set(self, scale=1):
         
